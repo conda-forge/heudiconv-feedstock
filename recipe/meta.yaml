@@ -1,6 +1,6 @@
 {% set name = "heudiconv" %}
-{% set version = "1.6.0" %}
-{% set sha256 = "64b865c35d5b39212965fd7b5977249fcffd9f300492e46336118b60b224b3a9" %}
+{% set version = "1.7.0" %}
+{% set sha256 = "76ca8acacc742ef03d6c7e9a11137c9c56121094de6252381cadeb762766bd6e" %}
 
 package:
   name: {{ name }}
